@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f7f4" />
+  <title>ROBE — Your wardrobe, reimagined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="ROBE home"><span class="brand-mark">r.</span><span>robe</span></a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-item" data-page="wardrobe"><span class="nav-icon">▧</span>My wardrobe <span class="nav-count" id="wardrobe-count">0</span></button>
+        <button class="nav-item" data-page="outfits"><span class="nav-icon">✳</span>Today's fits</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="sidebar-note"><span class="note-icon">✦</span><p>Your style is already<br>in your wardrobe.</p></div><button class="profile-link" data-page="profile"><span class="avatar">S</span><span><b id="sidebar-name">Style seeker</b><small>Style profile</small></span><span class="more">···</span></button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menu-btn" aria-label="Open menu">☰</button><span class="breadcrumb">PERSONAL STYLIST <i>/</i> <b id="crumb">OVERVIEW</b></span><div class="top-actions"><span class="date-label" id="today-date"></span><button class="icon-button" id="help-btn" aria-label="About this app">?</button></div></header>
+      <div class="content" id="page-content"></div>
+      <footer class="footer"><span>ROBE <i>·</i> YOUR WARDROBE, REIMAGINED</span><span>MADE FOR WHAT YOU ALREADY OWN</span></footer>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close">×</button><p class="eyebrow">ADD TO YOUR COLLECTION</p><h2 id="modal-title">A piece you own.</h2><p class="modal-sub">Your wardrobe stays in this browser. Add a piece to start creating outfits.</p><form id="item-form"><label class="upload-box" for="item-image"><span class="upload-preview" id="upload-preview">＋</span><span><b id="upload-label">Choose a photo</b><small>JPG, PNG or WebP · up to 8 MB</small></span><input type="file" id="item-image" accept="image/jpeg,image/png,image/webp" required></label><div class="form-grid"><label>Category<select id="item-category" required></select></label><label>Colour<input id="item-color" placeholder="e.g. navy" required maxlength="30"></label><label>Pattern<select id="item-pattern"><option>Solid</option><option>Striped</option><option>Checked</option><option>Floral</option><option>Graphic</option><option>Other</option></select></label><label>Description <span class="optional">OPTIONAL</span><input id="item-description" placeholder="A little detail about it" maxlength="100"></label></div><p class="form-error" id="form-error" role="alert"></p><button class="button button-dark full" type="submit">Add to wardrobe <span>↗</span></button></form></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
