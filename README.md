@@ -14,3 +14,43 @@ Open `index.html` in a modern browser, or serve this folder with any static file
 - The profile location is saved for future weather integration; no weather is fetched yet.
 
 The next production phase would add a server, user authentication, private object storage, and API-backed weather or image recognition before offering multi-user accounts.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Practicing Git and GitHub workflows.
